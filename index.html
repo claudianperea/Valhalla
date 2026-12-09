@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valhalla Home</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a class="navbar-brand" href="index.html">Valhalla</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#faq">Questions</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Smart solutions for growth <span class="highlight">your online business</span></h1>
+            <p>We audit your code, detect risks before they reach production, and help you launch reliable software.</p>
+        </div>
+
+        <form action="https://formspree.io/f/mnqvydgk" method="POST">
+            <input type="email" name="email" placeholder="Enter your email" required>
+            <button type="submit">Suscribe</button>
+        </form>
+        </section>
+        <section class="about us" id="about">
+                <div class="about-content">
+                    <h2>The best place to audit your software</h2>
+                    <p>We combine human reviews with automated tools to identify errors, vulnerabilities, and technical debt. We provide you with a clear report, including priorities and concrete steps for remediation.</p>
+                </div>
+                <article class="about-img-container">
+                    <img src="./assets/img/person-programing.png" alt="developer">
+                    <a href="#services" class="about-img">Learn more</a>
+                </article>
+
+
+        </section>
+        <Section class="services" id="services">
+            <h2>We support teams throughout Latin America</h2>
+            <p>Startups, agencies, and IT departments rely on us to keep their software healthy as they grow.</p>
+            <ul class="services-list">
+                <li><h3>Publishing</h3><p>Plan, review, and publish each version with automated quality checks.</p></li>
+                <li><h3>Analytics</h3><p>Measure your application's performance and receive easy-to-understand reports.</p></li>
+                <li><h3>Guidance</h3><p>An assigned auditor addresses your questions and reviews each finding with you.</p></li>
+            </ul>
+        </Section> 
+        <section class="faq" id="faq">
+         <div class="faq-content">
+            <h2>frequently asked questions</h2>
+            
+            <h4>How do I sign up for the service?</h4>
+            <p>Provide your email, and an advisor will get in touch with you in less than 24 hours.</p>
+
+            <h4>What should I prepare before getting started?</h4>
+            <p>Read-only access to your repository and a brief description of your product.</p>
+
+            <h4>Does my company need its own technical team?</h4>
+            <p>No. Our report is designed so that anyone in the business can understand the priorities.</p>
+
+         </div>   
+         
+            <article class="services-bulletin">
+                <h3>How can we help you?</h3>
+                <p>Subscribe to our newsletter and receive updates on security and best practices.</p>
+                <form action="https://formspree.io/f/mnqvydgk" method="POST">
+                    <input type="email" name="email" placeholder="Enter your email" required>
+                    <button type="submit">Suscribe</button>
+            </article>
+        </section> 
+        
+        <section id="testimonials" aria-labelledby="testimonials-title">
+
+            <header class="testimonials-header">
+                <span class="section-label">Testimonials</span>
+                <h2 id="testimonials-title">What our clients say</h2>
+            </header>
+
+            <div class="testimonials-carousel">
+
+                <figure class="testimonial-card" id="testimonial-1">
+                    <blockquote>
+                        <p>
+                            “In one week, they found problems that had gone unnoticed for months. 
+                            The report was crystal clear.”
+                        </p>
+                    </blockquote>
+
+                    <figcaption>
+                        <strong>Amelia Ortiz</strong>
+                        <span>General manager</span>
+                    </figcaption>
+                </figure>
+
+                <figure class="testimonial-card" id="testimonial-2">
+                    <blockquote>
+                        <p>
+                            “Their review helped us launch the new version
+                            without any incidents. Now, we conduct audits every quarter.”
+                        </p>
+                    </blockquote>
+
+                    <figcaption>
+                        <strong>Jacobo Restrepo</strong>
+                        <span>CTO</span>
+                    </figcaption>
+                </figure>
+
+                <figure class="testimonial-card" id="testimonial-3">
+                    <blockquote>
+                        <p>
+                            “Finally, a technical report that the entire team
+                            understands. The priorities were clear
+                            from day one.”
+                        </p>
+                    </blockquote>
+
+                    <figcaption>
+                        <strong>Mariana Quintero</strong>
+                        <span>Product Lead</span>
+                    </figcaption>
+                </figure>
+
+            </div>
+
+            <div class="carousel-controls">
+                <button type="button" class="prev" aria-label="Testimonio anterior">
+                    <img src="./assets/icons/anterior.svg" alt="Anterior">
+                </button>
+
+                <button type="button" class="next" aria-label="Siguiente testimonio">
+                    <img src="./assets/icons/siguiente.svg" alt="Siguiente">
+                </button>
+            </div>
+
+    </section>
+            
+    </main>
+    
+    <footer>
+        <p>
+            &copy; 2024 Valhalla. All rights reserved.
+        </p>
+        <section class="footer-links">
+            <a href="#home">Volver arriba</a>
+            <a href="#about">About Us</a>
+            <a href="#services">Services</a>
+            <a href="#faq">Questions</a>
+            <a href="#testimonials">Testimonials</a>
+        </section>  
+    </footer>
+</body>
+</html>
