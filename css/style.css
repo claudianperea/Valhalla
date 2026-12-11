@@ -15,11 +15,19 @@
     --color-error: #FF6B6B;
 }
 
+html {
+    scroll-behavior: smooth;
+    scroll-padding: inherit;
+}
+
 body {
     font-family: "Inter", sans-serif;
     font-weight: 400;
+    font-size: 16px;
     background: var(--color-bg);
     color: var(--color-text);
+    margin: 0;
+    padding: 0;
 }
 
 h1, h2 {
@@ -38,21 +46,20 @@ p {
     font-weight: 400;
 }
 
-.navbar{
-    display:flex;
+.navbar {
+    display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 20px;
-    gap: 50px;
-    position:relative;
-    color: var(--color-text);
+    padding: 20px 5%;
+    gap: 20px;
     background-color: var(--color-bg);
 }
 
-.navbar a {
+a {
     color: var(--color-text);
     text-decoration: none;
 }
+
 .nav-links li a {
     padding: 8px 10px;
     background-color: var(--color-accent);
@@ -68,44 +75,58 @@ p {
 ul.nav-links {
     list-style: none;
     display: flex;
+    flex-wrap: wrap;
     gap: 20px;
 }
 
 .hero {
+    padding: 80px 5%;
     display: flex;
+    flex-direction: column;
+    justify-content: center;
     align-items: center;
-    justify-content:center;
     text-align: center;
-    padding: 100px 5%;
-    width: 100%;
-    min-height: 100dvh;
+    min-height: 90dvh;
 }
 
-h1 {
-    font-size: 48px;
+span{
+    color: var(--color-muted);
+}
+
+.hero h1 {
+    font-size: clamp(28px, 5vw, 48px);
+    max-width: 900px;
     line-height: 1.2;
     margin-bottom: 20px;
 }
 
+.hero p {
+    max-width: 700px;
+    line-height: 1.6;
+}
+
 .hero form {
     display: flex;
-    gap: 20px;
-    margin-top: 50px;
-    height: 50px;
-    margin:50px;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    max-width: 600px;
+    margin: 30px auto;
 }
 
 form input[type="email"] {
-    padding: 10px;
+    padding: 15px;
     border: none;
-    border-radius: 5px;
-    width: 250px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 300px;
 }
 
 form button {
-    padding: 10px 20px;
+    padding: 15px 20px;
     border: none;
-    border-radius: 5px;
+    border-radius: 20px;
     background-color: var(--color-accent);
     color: var(--color-on-accent);
     font-weight: 700;
@@ -114,34 +135,26 @@ form button {
 
 .about {
     display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
     padding: 80px 5%;
-    background-color: var(--color-surface);
-    justify-content: space-between;
-    margin-bottom: 40px;
 }
 
 .about-content {
+    width: 100%;
     max-width: 600px;
-    margin: 20px;
-}
-
-.about.img-container {
-    align-items: center;
-    justify-content: center;
-    gap: 50px;
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    max-width: 600px;
-    margin: 0 auto;
+    margin: 0;
+    min-width: 0;
 }
 
 .about img {
     max-width: 100%;
-    width: 240px;
+    width: 400px;
     height: auto;
     border-radius: 16px;
 }
+
 
 .about a {
     display: inline-block;
@@ -153,19 +166,18 @@ form button {
     border-radius: 5px;
 }
 
+
 .services {
+    text-align: center;
     padding: 80px 5%;
-    background-color: var(--color-bg);
 }
 
-.services h2 {
-    text-align: center;
-    margin-bottom: 40px;
-}
+
 .services p {
     text-align: center;
     padding: 10px;
 }
+
 .services-list {
     display: flex;
     flex-direction: column;
@@ -176,11 +188,20 @@ form button {
 
 .faq {
     padding: 80px 5%;
-    background-color: var(--color-surface);
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 40px;
+}
+
+.faq form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
 }
 
 .services-bulletin {
@@ -194,11 +215,6 @@ form button {
 .faq h2 {
     text-align: center;
     margin-bottom: 40px;
-}
-.faq form {
-    gap: 20px;
-    max-width: 600px;
-    margin: 0 auto;
 }
 
 #testimonials {
@@ -219,6 +235,7 @@ form button {
 .testimonials-carousel {
     display: flex;
     gap: 24px;
+    width: 100%;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
     scroll-behavior: smooth;
@@ -230,7 +247,8 @@ form button {
     box-sizing: border-box;
     padding: 32px;
     margin: 0;
-    border: 1px solid #ddd;
+    background: var(--color-accent);
+    color: var(--color-on-accent);
     border-radius: 16px;
 }
 
@@ -253,13 +271,23 @@ form button {
     margin-top: 24px;
 }
 
-.carousel-controls button {
+.carousel-controls a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     width: 45px;
     height: 45px;
-    border: 1px solid #ddd;
+    border: 1px solid var(--color-accent);
     border-radius: 50%;
     background-color: transparent;
+    color: var(--color-accent);
+    text-decoration: none;
     cursor: pointer;
+}
+
+.carousel-controls a:hover {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
 }
 
 footer {
@@ -269,25 +297,177 @@ footer {
     color: var(--color-muted);
 }
 
-@media (min-width: 768px) {
-    header {
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-        text-align: left;
+@media (max-width: 1024px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
-    nav {
-        justify-content: flex-end;
+    ul.nav-links {
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 60px 5%;
+        min-height: 70dvh;
+    }
+
+    .about {
+        padding: 60px 5%;
+        gap: 25px;
+    }
+
+    .about img {
+        max-width: 300px;
+    }
+
+    .services,
+    .faq,
+    #testimonials {
+        padding: 60px 5%;
     }
 }
 
-@media (min-width: 1200px) {
-    header {
-        padding: 20px 60px;
+@media (max-width: 700px) {
+
+    /* Navegación */
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
     }
 
-    nav {
-        gap: 30px;
+    .navbar-brand {
+        font-size: 24px;
     }
+
+    ul.nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    /* Hero */
+
+    .hero {
+        padding: 60px 20px;
+        min-height: auto;
+    }
+
+    .hero form {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    form input[type="email"] {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    form button {
+        width: 100%;
+    }
+
+    /* Sobre nosotros */
+
+    .about {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 20px;
+        gap: 25px;
+    }
+
+    .about-content {
+        width: 100%;
+    }
+
+    .about img {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    /* Servicios */
+
+    .services {
+        padding: 50px 20px;
+    }
+
+    .services-list {
+        width: 100%;
+    }
+
+    /* Preguntas frecuentes */
+
+    .faq {
+        padding: 50px 20px;
+        gap: 20px;
+    }
+
+    .faq form {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .services-bulletin {
+        width: 100%;
+    }
+
+    /* Testimonios */
+
+    #testimonials {
+        padding: 50px 20px;
+    }
+
+    .testimonial-card {
+        padding: 20px;
+    }
+
+    .testimonial-card blockquote {
+        font-size: 16px;
+    }
+
+    /* Footer */
+
+    footer {
+        padding: 30px 20px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    .navbar-brand {
+        font-size: 22px;
+    }
+
+    .hero {
+        padding: 40px 15px;
+    }
+
+    .testimonial-card {
+        padding: 15px;
+    }
+
+    .carousel-controls button {
+        width: 40px;
+        height: 40px;
+    }
+
 }

@@ -2,7 +2,7 @@
 
 ## Pront N°1
 
-Utilice ChatGpt para la generacion de la estruptura html del carrucel, tome lo que chat me dio y los cambien y adapte segun los que necesitaba, este es el pronto utilizado para ello:
+Utilice ChatGpt para la generacion de la estruptura html del carrucel, tome lo que chat me dio y los cambie y adapte segun los que necesitaba, este es el pronto utilizado para ello:
 
 *ayudame con el codigo html de un carrusel para testimonials, con semantica:  Testimonios (#testimonials · etiqueta "Testimonios")
 Título: "Lo que dicen nuestros clientes"
@@ -82,3 +82,5 @@ Respuesta:
         </button>
     </div>
 </section>```
+
+
